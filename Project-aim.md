@@ -3,12 +3,12 @@ Welcome to the CotZ wiki!
 Curse of the Zilart is a solo-play focused server, aiming to make every content soloable with trusts. Inspired by DQX Offline and Solocraft.
 
 Base features:
-All jobs unlocked
-Sub jobs unlocked
-All limit breaks (max level 99 from the start)
-80 slots inventory unlocked
-All maps
-All outpost warps
+All jobs unlocked,
+Sub jobs unlocked,
+All limit breaks (max level 99 from the start),
+80 slots inventory unlocked,
+All maps,
+All outpost warps,
 5 trusts summons from the start
 
 To keep the inherent MMO aspect of the game, join other players in large scale battles that can influence the entire world of Vana'diel.
