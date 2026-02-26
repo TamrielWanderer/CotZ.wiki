@@ -27,4 +27,7 @@ To keep the inherent MMO aspect of the game, join other players in large scale b
 
 * Server-wide Linkshell for all players.
 
+[EDIT - IMPORTANT!]
+As Retail is basically doing this with buffs to Trusts for better solo experience this project is now only for testing weird stuff on local repository.
+
 [Wiki in progress]
